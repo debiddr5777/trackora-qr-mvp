@@ -1,0 +1,9 @@
+opencv-python
+pyzbar
+paho-mqtt
+fastapi
+uvicorn
+pyotp
+qrcode[pil]
+requests
+python-dotenv
